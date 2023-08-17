@@ -4,9 +4,9 @@ As you know Debian Live use Calamares for install and every program must have co
 
 So, start booting with usb live, I've used Gnome Edition and stop to start installation, first we must open terminal: 
 
-` sudo -i
+`sudo -i`
 
-nano /etc/calamares/modules/mount.conf `
+`nano /etc/calamares/modules/mount.conf`
 
 and past at the end of the file: 
 
@@ -31,7 +31,8 @@ you must mount your root disk in mnt, if you don't know the disk id, open app Di
 
 `cd @ `
 
-there you will find etc and then fstab 
+there you will find etc and then fstab
+
 `cd etc`
 
 `nano fstab`
@@ -73,11 +74,11 @@ We will install Snapper and the required packages to set GRUB-BTRFS with:
 
 We need to make some prep-work to set snapper to save our snapshots to the subvolume snapshots that we created previously. 
 
-`` cd /`
+` cd /`
 
 `sudo umount .snapshots`
 
-`sudo rm -r .snapshots ``
+`sudo rm -r .snapshots `
 
 At this point we can create a new configuration for Snapper: 
 
