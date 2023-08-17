@@ -73,11 +73,11 @@ We will install Snapper and the required packages to set GRUB-BTRFS with:
 
 We need to make some prep-work to set snapper to save our snapshots to the subvolume snapshots that we created previously. 
 
-` cd /
+`` cd /`
 
-sudo umount .snapshots
+`sudo umount .snapshots`
 
-sudo rm -r .snapshots `
+`sudo rm -r .snapshots ``
 
 At this point we can create a new configuration for Snapper: 
 
