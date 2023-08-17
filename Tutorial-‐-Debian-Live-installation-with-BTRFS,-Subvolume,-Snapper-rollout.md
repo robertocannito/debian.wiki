@@ -44,16 +44,16 @@ boot again with live and open terminal:
 
 you must mount your root disk in mnt, if you don't know the disk id, open app Disk and check there if is sda2 or other 
 
-` mount /dev/sda2 /mnt
+`mount /dev/sda2 /mnt`
 
-cd /mnt
+`cd /mnt`
 
-cd @ `
+`cd @ `
 
 there you will find etc and then fstab 
-` cd etc
+`cd etc`
 
-nano fstab
+`nano fstab`
 
 my fstab is:
 
