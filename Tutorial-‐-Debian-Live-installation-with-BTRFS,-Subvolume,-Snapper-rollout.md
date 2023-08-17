@@ -10,27 +10,8 @@ nano /etc/calamares/modules/mount.conf `
 
 and past at the end of the file: 
 
-`btrfsSubvolumes:`
-    `- mountPoint: /`
-      `subvolume: /@`
-    `- mountPoint: /home`
-      `subvolume: /@home`
-    `- mountPoint: /root`
-      `subvolume: /@root`
-    `- mountPoint: /srv`
-      `subvolume: /@srv      `
-    `- mountPoint: /var/cache`
-      `subvolume: /@cache`
-    `- mountPoint: /var/log`
-      `subvolume: /@log`
-    `- mountPoint: /var/tmp`
-      `subvolume: /@tmp      `
-    `- mountPoint: /var/lib/AccountsService`
-      `subvolume: /@var@lib@AccountsService`
-    `- mountPoint: /var/lib/gdm3`
-      `subvolume: /@var@lib@gdm3`
-    `- mountPoint: /.snapshots`
-      `subvolume: /@snapshots`
+![immagine](https://github.com/robertocannito/debian/assets/107928595/78706d85-19a7-4d71-a2c6-35a45a14be8c)
+
 
 you may change add or delete subvolumes that you need
 
