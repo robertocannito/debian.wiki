@@ -10,29 +10,30 @@ nano /etc/calamares/modules/mount.conf `
 
 and past at the end of the file: 
 
-__btrfsSubvolumes:__
-    __- mountPoint: /__
-      __subvolume: /@__
-    __- mountPoint: /home__
-      __subvolume: /@home__
-    __- mountPoint: /root__
-      __subvolume: /@root__
-    __- mountPoint: /srv__
-      __subvolume: /@srv      __
-    __- mountPoint: /var/cache__
-      __subvolume: /@cache__
-    __- mountPoint: /var/log__
-      __subvolume: /@log__
-    __- mountPoint: /var/tmp__
-      __subvolume: /@tmp      __
-    __- mountPoint: /var/lib/AccountsService__
-      __subvolume: /@var@lib@AccountsService__
-    __- mountPoint: /var/lib/gdm3__
-      __subvolume: /@var@lib@gdm3__
-    __- mountPoint: /.snapshots__
-      __subvolume: /@snapshots__
+> btrfsSubvolumes:
+    - mountPoint: /
+      subvolume: /@
+    - mountPoint: /home
+      subvolume: /@home
+    - mountPoint: /root
+      subvolume: /@root
+    - mountPoint: /srv
+      subvolume: /@srv      
+    - mountPoint: /var/cache
+      subvolume: /@cache
+    - mountPoint: /var/log
+      subvolume: /@log
+    - mountPoint: /var/tmp
+      subvolume: /@tmp      
+    - mountPoint: /var/lib/AccountsService
+      subvolume: /@var@lib@AccountsService
+    - mountPoint: /var/lib/gdm3
+      subvolume: /@var@lib@gdm3
+    - mountPoint: /.snapshots
+      subvolume: /@snapshots
 
- you may change add or delete subvolumes that you need
+
+you may change add or delete subvolumes that you need
 
 After that you may start standard installation with BTRFS file system as usual, at the end restart BUT THERE'S A TRICK
 
