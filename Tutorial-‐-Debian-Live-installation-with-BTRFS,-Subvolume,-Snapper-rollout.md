@@ -65,7 +65,7 @@ This is the fist step, to have a correct file system in btrfs with correct subvo
 As you may see my /home is in normal partition and not in subvolume, this is a problem for Calameres because I have 2 disks and home is in second disk and Calamares doesn't recognize this, on my other laptop with only 1 hard disk all has gone well.
 
 
- SNAPPER
+### SNAPPER
 
 We will install Snapper and the required packages to set GRUB-BTRFS with: 
 
@@ -120,4 +120,56 @@ I will keep only 30 pairs of snapshots, you can set a different number if you de
 `sudo snapper -c root set-config "NUMBER_LIMIT_IMPORTANT=30" `
 
 
-GRUB-BTRFS
+### GRUB-BTRFS
+
+GRUB-BTRFS is not available on the Debian repos so we are going to install from source, let’s clone the repo and install it: 
+
+`git clone https://github.com/Antynea/grub-btrfs.git`
+
+`cd grub-btrfs`
+
+`sudo make install `
+
+ The installation should be successful and if it is it should also already detect our created snapshot.
+
+Now we must enable the monitoring service so that GRUB-BTRFS can automatically update every time we create or delete a snapshot and update our grub menu with:
+
+ # To start the daemon run:
+
+`sudo systemctl start grub-btrfsd`
+
+# To activate it during system startup, run:
+
+`sudo systemctl enable grub-btrfsd `
+
+
+### Snapper-Rollback
+
+Also needs to be installed from Git:
+
+cd ..
+
+# if you were inside the previous git repo
+
+`git clone https://github.com/jrabinow/snapper-rollback.git`
+
+`cd snapper-rollback`
+
+`sudo cp snapper-rollback.py /usr/local/bin/snapper-rollback`
+
+`sudo cp snapper-rollback.conf /etc/`
+
+`sudo nano /etc/snapper-rollback.conf`
+
+Since we are using Debian, the main subvolume will be named rootfs instead of @. Thus, it's necessary to edit that line to make it look like this:
+
+# config for btrfs root
+
+[root]
+
+# Name of your linux root subvolume
+
+subvol_main = @rootfs
+
+That is all, I've tested on my two notebook and I hope this will help you in this matter 
+
