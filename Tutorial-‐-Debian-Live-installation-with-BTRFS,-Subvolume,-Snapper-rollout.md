@@ -10,10 +10,10 @@ nano /etc/calamares/modules/mount.conf `
 
 and past at the end of the file: 
 
-`btrfsSubvolumes:`
-`    - mountPoint: /`
-`      subvolume: /@`
-`    - mountPoint: /home`
+* btrfsSubvolumes:
+    - mountPoint: /
+      subvolume: /@
+    - mountPoint: /home
       subvolume: /@home
     - mountPoint: /root
       subvolume: /@root
@@ -31,7 +31,6 @@ and past at the end of the file:
       subvolume: /@var@lib@gdm3
     - mountPoint: /.snapshots
       subvolume: /@snapshots
-
 
 you may change add or delete subvolumes that you need
 
