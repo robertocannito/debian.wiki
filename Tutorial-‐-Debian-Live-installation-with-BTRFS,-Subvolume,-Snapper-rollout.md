@@ -9,27 +9,27 @@ So, start booting with usb live, I've used Gnome Edition and stop to start insta
 nano /etc/calamares/modules/mount.conf `
 
 and past at the end of the file: 
-`btrfsSubvolumes:
-    - mountPoint: /
-      subvolume: /@
-    - mountPoint: /home
-      subvolume: /@home
-    - mountPoint: /root
-      subvolume: /@root
-    - mountPoint: /srv
-      subvolume: /@srv      
-    - mountPoint: /var/cache
-      subvolume: /@cache
-    - mountPoint: /var/log
-      subvolume: /@log
-    - mountPoint: /var/tmp
-      subvolume: /@tmp      
-    - mountPoint: /var/lib/AccountsService
-      subvolume: /@var@lib@AccountsService
-    - mountPoint: /var/lib/gdm3
-      subvolume: /@var@lib@gdm3
-    - mountPoint: /.snapshots
-      subvolume: /@snapshots`
+`btrfsSubvolumes:`
+    `- mountPoint: /`
+      `subvolume: /@`
+    `- mountPoint: /home`
+      `subvolume: /@home`
+    `- mountPoint: /root`
+      `subvolume: /@root`
+    `- mountPoint: /srv`
+      `subvolume: /@srv      `
+    `- mountPoint: /var/cache`
+      `subvolume: /@cache`
+    `- mountPoint: /var/log`
+      `subvolume: /@log`
+    `- mountPoint: /var/tmp`
+      `subvolume: /@tmp      `
+    `- mountPoint: /var/lib/AccountsService`
+      `subvolume: /@var@lib@AccountsService`
+    `- mountPoint: /var/lib/gdm3`
+      `subvolume: /@var@lib@gdm3`
+    `- mountPoint: /.snapshots`
+      `subvolume: /@snapshots`
 
  you may change add or delete subvolumes that you need
 
