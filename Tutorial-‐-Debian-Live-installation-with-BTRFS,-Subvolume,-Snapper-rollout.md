@@ -134,11 +134,11 @@ GRUB-BTRFS is not available on the Debian repos so we are going to install from 
 
 Now we must enable the monitoring service so that GRUB-BTRFS can automatically update every time we create or delete a snapshot and update our grub menu with:
 
- # To start the daemon run:
+To start the daemon run:
 
 `sudo systemctl start grub-btrfsd`
 
-# To activate it during system startup, run:
+To activate it during system startup, run:
 
 `sudo systemctl enable grub-btrfsd `
 
@@ -149,7 +149,7 @@ Also needs to be installed from Git:
 
 cd ..
 
-# if you were inside the previous git repo
+if you were inside the previous git repo
 
 `git clone https://github.com/jrabinow/snapper-rollback.git`
 
