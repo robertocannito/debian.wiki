@@ -10,7 +10,7 @@ nano /etc/calamares/modules/mount.conf `
 
 and past at the end of the file: 
 
-* btrfsSubvolumes:
+> btrfsSubvolumes:
     - mountPoint: /
       subvolume: /@
     - mountPoint: /home
@@ -31,7 +31,6 @@ and past at the end of the file:
       subvolume: /@var@lib@gdm3
     - mountPoint: /.snapshots
       subvolume: /@snapshots
-
 you may change add or delete subvolumes that you need
 
 After that you may start standard installation with BTRFS file system as usual, at the end restart BUT THERE'S A TRICK
