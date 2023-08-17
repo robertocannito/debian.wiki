@@ -163,11 +163,11 @@ cd ..
 
 Since we are using Debian, the main subvolume will be named rootfs instead of @. Thus, it's necessary to edit that line to make it look like this:
 
-# config for btrfs root
+config for btrfs root
 
 [root]
 
-# Name of your linux root subvolume
+Name of your linux root subvolume
 
 subvol_main = @rootfs
 
