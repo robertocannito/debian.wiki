@@ -66,7 +66,7 @@ This is the fist step, to have a correct file system in btrfs with correct subvo
 As you may see my /home is in normal partition and not in subvolume, this is a problem for Calameres because I have 2 disks and home is in second disk and Calamares doesn't recognize this, on my other laptop with only 1 hard disk all has gone well.
 
 
-### SNAPPER
+**### SNAPPER**
 
 We will install Snapper and the required packages to set GRUB-BTRFS with: 
 
@@ -121,7 +121,7 @@ I will keep only 30 pairs of snapshots, you can set a different number if you de
 `sudo snapper -c root set-config "NUMBER_LIMIT_IMPORTANT=30" `
 
 
-### GRUB-BTRFS
+**### GRUB-BTRFS**
 
 GRUB-BTRFS is not available on the Debian repos so we are going to install from source, let’s clone the repo and install it: 
 
@@ -144,7 +144,7 @@ To activate it during system startup, run:
 `sudo systemctl enable grub-btrfsd `
 
 
-### Snapper-Rollback
+**### Snapper-Rollback**
 
 Also needs to be installed from Git:
 
