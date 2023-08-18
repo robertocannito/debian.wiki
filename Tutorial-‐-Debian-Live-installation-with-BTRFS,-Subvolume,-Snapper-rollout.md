@@ -172,5 +172,22 @@ Name of your linux root subvolume
 
 subvol_main = @rootfs
 
-That is all, I've tested on my two notebook and I hope this will help you in this matter 
+That is all, I've tested on my two notebook and I hope this will help you in this matter.
+
+Additional tools:
+
+If you want you may also install btrfs-assistant, this is an easy tools for snapshots management, very nice to use:
+
+`https://gitlab.com/btrfs-assistant/btrfs-assistant`
+
+
+Another tools also good for description in snapper is
+
+`https://gist.github.com/imthenachoman/f722f6d08dfb404fed2a3b2d83263118`
+
+in debian snapper has not description, just one pre and one post apt, with this script you will have a full descption:
+
+
+
+![Schermata del 2023-08-18 15-56-04](https://github.com/robertocannito/debian/assets/107928595/745be2aa-5d42-4e31-9ba4-d452b2afd1cf)
 
